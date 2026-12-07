@@ -487,6 +487,23 @@
    "onHand": 0,
    "minOnHand": 1,
    "u": 1795013182954
+  },
+  {
+   "id": "mxdhcgbogmja",
+   "changes": [],
+   "name": "Packaging Tape",
+   "category": "Front desk",
+   "unit": "Rolls",
+   "qty": 1,
+   "packSize": "6",
+   "interval": null,
+   "url": "https://www.amazon.com/Scotch-Shipping-Packaging-6-Rolls-3850-6/dp/B000087KUA/ref=sr_1_2_sspa?crid=TF3OM88KDW7X&dib=eyJ2IjoiMSJ9.e_BzZGOw0eO8hu0a3Nwvfpw-Tp9HYH48XzgwTVdwH2h__Kvzb7EzwyWlj6lrRz4trJexbKu47-A3ly5xMFKP1RYINLqVlqq3HBTwpR0-ZNvMa4aUvcH6a_2TrRaWhZWLSNwVjk37BxNfuxoBVTRM92M7cJhktW2EI64gCZcVKxCezOEPbaj3non9A7w6sd4RVtDq2V7bp1k9WLOPqbEbvVOS-vDqES3oBc9p_vjOL312RJxLts4FU7KKJ4IstEVjK3Tn-tO9fHstuaKBWnjSf5z2nd72QkZGAanIIKcy-pc.lLM8Yeq4MoYOm1cP7GpArNJ1lKsKJ5zmsgxjqal2RP8&dib_tag=se&keywords=packing%2Btape%2B3%2Binch%2Bcore&qid=1796660318&sprefix=packing%2Btape%2B3%2Binch%2Bcore%2Caps%2C161&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1",
+   "notes": "",
+   "photo": "https://m.media-amazon.com/images/I/71HggC0lZGL._SX522_.jpg",
+   "deviceIds": [],
+   "onHand": 0,
+   "minOnHand": 2,
+   "u": 1796660621988
   }
  ],
  "orders": [

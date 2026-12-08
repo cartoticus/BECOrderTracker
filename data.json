@@ -15,7 +15,7 @@
    "name": "Multifold Paper Towels, 2 Ply",
    "category": "Janitorial",
    "unit": "case",
-   "qty": 1,
+   "qty": 2,
    "packSize": "16",
    "url": "https://www.amazon.com/Pacific-Multifold-Previously-Signature-21000/dp/B004YK2KSM/ref=sr_1_3?crid=KN6GD7KLXAH3&dib=eyJ2IjoiMSJ9.u3saaDe2vBQujHJBRhtEtBWUJHZPu1QO-NRTCKEv8gnEZkMonZGAd0UjobwVRiAkUD4ExxrQX3TLUT_1A1ry9CleFyxYL5bpdLi1KBrU_4LkrY6KWPTl02_Bk6RYnWha6mhVN58A5nc6TpFYwX_fSSAn9kvLpF_S65e43egkT8luaoe64XoNeY1KIbUX9dPx_fTW6P9j7C6x0IF63u2U4TIX_QVEB7GLHQwtkeQa8o0.VZf6xiUsxY8A88b5rt7x18YhzwChTKh4fC33hq7-UhE&dib_tag=se&keywords=multifold+paper+towels+21000&qid=1778876971&sprefix=multifold+paper+towels+21000%2Caps%2C144&sr=8-3",
    "photo": "https://m.media-amazon.com/images/I/619vxQsQwwL._SX522_.jpg",
@@ -39,7 +39,7 @@
      "note": "better price"
     }
    ],
-   "u": 1793198054969,
+   "u": 1796766441903,
    "deviceIds": []
   },
   {
@@ -62,7 +62,7 @@
    "name": "Facial Tissue, 2-ply, 30 boxes",
    "category": "Janitorial",
    "unit": "carton",
-   "qty": 1,
+   "qty": 2,
    "packSize": "",
    "url": "https://www.amazon.com/Facial-Tissue-2-Ply-Boxes-carton/dp/B018HUP15S/ref=sr_1_8?crid=2T0ZR64DLTMK3&dib=eyJ2IjoiMSJ9.6HjCVhe07g1s4mPsGIB9q2eKmJsrGs9in1ybrNoQN4UaGj0MCSPSNZMQ0_CBBar_VSGAY5KjdpRF1jo2EBvoUsEvsCWJHUEn4qPrJx99NZ0NTAtkVCIlXItsIplAyG3Fw_BofKCbU_-fAbXTkLjyxhKdOCXRrz_VsZL4GPVLG-PXlmX9iPWjTmniYs5MmMtKM7Bb58PSvsOYh6HRwBLarareBnAITtVAMKMnoFJpQbG4jGGpoU6owt-pSI1_q2kIZYW1i9hzXF77byQIGCBCJU0TWcNh2hM9GIkRa8WA30M.xJoO_PFxzFqgkU2KiZE20SEkfP-ZoGLjYkKGXsubtLA&dib_tag=se&keywords=gen+facial+tissue%2C+2-ply%2C+100+tissues%2Fbox%2C+30+boxes%2Fcarton&nsdOptOutParam=true&qid=1789148348&sprefix=gen+facial+tissue+%2Caps%2C168&sr=8-8",
    "photo": "https://m.media-amazon.com/images/I/41lrnawIrqL._AC_PIbundle-30,TopRight,0,0_SH20_.jpg",
@@ -78,7 +78,7 @@
      "note": "Switched listings (from order history)"
     }
    ],
-   "u": 1793198054969,
+   "u": 1796766441903,
    "deviceIds": []
   },
   {
@@ -847,24 +847,111 @@
    ],
    "orderNo": "SO1530937",
    "u": 1796765862070
+  },
+  {
+   "id": "mxf8cjhrogo4",
+   "date": "2026-12-08",
+   "lines": [
+    {
+     "itemId": "mxdhcgbogmja",
+     "name": "Packaging Tape",
+     "unit": "Rolls",
+     "url": "https://www.amazon.com/Scotch-Shipping-Packaging-6-Rolls-3850-6/dp/B000087KUA/ref=sr_1_2_sspa?crid=TF3OM88KDW7X&dib=eyJ2IjoiMSJ9.e_BzZGOw0eO8hu0a3Nwvfpw-Tp9HYH48XzgwTVdwH2h__Kvzb7EzwyWlj6lrRz4trJexbKu47-A3ly5xMFKP1RYINLqVlqq3HBTwpR0-ZNvMa4aUvcH6a_2TrRaWhZWLSNwVjk37BxNfuxoBVTRM92M7cJhktW2EI64gCZcVKxCezOEPbaj3non9A7w6sd4RVtDq2V7bp1k9WLOPqbEbvVOS-vDqES3oBc9p_vjOL312RJxLts4FU7KKJ4IstEVjK3Tn-tO9fHstuaKBWnjSf5z2nd72QkZGAanIIKcy-pc.lLM8Yeq4MoYOm1cP7GpArNJ1lKsKJ5zmsgxjqal2RP8&dib_tag=se&keywords=packing%2Btape%2B3%2Binch%2Bcore&qid=1796660318&sprefix=packing%2Btape%2B3%2Binch%2Bcore%2Caps%2C161&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1",
+     "qty": 1,
+     "received": false,
+     "receivedDate": null
+    },
+    {
+     "itemId": "tissue",
+     "name": "Facial Tissue, 2-ply, 30 boxes",
+     "unit": "carton",
+     "url": "https://www.amazon.com/Facial-Tissue-2-Ply-Boxes-carton/dp/B018HUP15S/ref=sr_1_8?crid=2T0ZR64DLTMK3&dib=eyJ2IjoiMSJ9.6HjCVhe07g1s4mPsGIB9q2eKmJsrGs9in1ybrNoQN4UaGj0MCSPSNZMQ0_CBBar_VSGAY5KjdpRF1jo2EBvoUsEvsCWJHUEn4qPrJx99NZ0NTAtkVCIlXItsIplAyG3Fw_BofKCbU_-fAbXTkLjyxhKdOCXRrz_VsZL4GPVLG-PXlmX9iPWjTmniYs5MmMtKM7Bb58PSvsOYh6HRwBLarareBnAITtVAMKMnoFJpQbG4jGGpoU6owt-pSI1_q2kIZYW1i9hzXF77byQIGCBCJU0TWcNh2hM9GIkRa8WA30M.xJoO_PFxzFqgkU2KiZE20SEkfP-ZoGLjYkKGXsubtLA&dib_tag=se&keywords=gen+facial+tissue%2C+2-ply%2C+100+tissues%2Fbox%2C+30+boxes%2Fcarton&nsdOptOutParam=true&qid=1789148348&sprefix=gen+facial+tissue+%2Caps%2C168&sr=8-8",
+     "qty": 2,
+     "received": false,
+     "receivedDate": null
+    },
+    {
+     "itemId": "multifold",
+     "name": "Multifold Paper Towels, 2 Ply",
+     "unit": "case",
+     "url": "https://www.amazon.com/Pacific-Multifold-Previously-Signature-21000/dp/B004YK2KSM/ref=sr_1_3?crid=KN6GD7KLXAH3&dib=eyJ2IjoiMSJ9.u3saaDe2vBQujHJBRhtEtBWUJHZPu1QO-NRTCKEv8gnEZkMonZGAd0UjobwVRiAkUD4ExxrQX3TLUT_1A1ry9CleFyxYL5bpdLi1KBrU_4LkrY6KWPTl02_Bk6RYnWha6mhVN58A5nc6TpFYwX_fSSAn9kvLpF_S65e43egkT8luaoe64XoNeY1KIbUX9dPx_fTW6P9j7C6x0IF63u2U4TIX_QVEB7GLHQwtkeQa8o0.VZf6xiUsxY8A88b5rt7x18YhzwChTKh4fC33hq7-UhE&dib_tag=se&keywords=multifold+paper+towels+21000&qid=1778876971&sprefix=multifold+paper+towels+21000%2Caps%2C144&sr=8-3",
+     "qty": 2,
+     "received": false,
+     "receivedDate": null
+    },
+    {
+     "itemId": "rolltowels",
+     "name": "Regular Paper Towels (rolls)",
+     "unit": "package",
+     "url": "https://www.amazon.com/Amazon-Basics-Ply-Paper-Towel/dp/B09BWFX1L6/ref=sr_1_1_ffob_sspa?crid=3BZK3CMUGCZ0P&dib=eyJ2IjoiMSJ9.cZBK_wAzpcoDMCAgYgt40ZDCa92qv32Sgx_hjerWMIHv1LunFWugZQnRgRMUBs-mzWAOERKDBpnrUcLpc4g2-UuNLwleO5Po5ZVRnPsB-d1_oPOkJkAOdE-MX_VQN6EBrN5CjmxQhwnM9v2ortGUBvEa-iX6dc_B08DjLvLTKMlieHB_gyWFvUpTiyQu430Wd0hEPBwzK1i47QiLNPfqZeQ_C_I7LL8x3e5CAt_x-jawJMrngcl4558no46gQ9Ruxp5Doj9W8QHte0yb6UzH85Pi7ePc6lcJcordtVjA45w.kXoo7fNC7JfsdteJnIlSsBbrfO-pjmjIxDhZkdVBaFk&dib_tag=se&keywords=paper+towels&qid=1781027063&rdc=1&sprefix=paper+to%2Caps%2C156&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1",
+     "qty": 1,
+     "received": false,
+     "receivedDate": null
+    },
+    {
+     "itemId": "toilet",
+     "name": "Toilet Paper, AmazonCommercial",
+     "unit": "case",
+     "url": "https://www.amazon.com/AmazonCommercial-Toilet-Tissues-Sheets-Rolls/dp/B07KWNSTRR/ref=sr_1_1?crid=3LFP63WYM2AT1&dib=eyJ2IjoiMSJ9.Uvnz_kYaI1mCYf3_TtcaKOLcgBf92ff0Vv4kyopLNYYkXwo6tn3CsZR2-owz1-bjHIZ5rYlpWGxvOK8iYYKuAs6qEc3H_N4SGRgscixYHlw3eG-C-RneGOqes2LX7lQzeBq0L-CQ5guJsLQe3l41prpfo-G4NHnbqSMBU-AAlBllwftxagDz52aarjs_edoqrxvwGRGA5c4JSu99SOLIM9rv_Cw_UEimVowm_j_udvk.G7ddK6LV1aFL-1bBRy-JSLLb33gWZaj3i1xxhis1K3Q&dib_tag=se&keywords=amazon+commercial+toilet+paper+80+rolls&qid=1778877387&sprefix=amazon+commercial+toilet+paper%2Caps%2C147&sr=8-1",
+     "qty": 1,
+     "received": false,
+     "receivedDate": null
+    },
+    {
+     "itemId": "mvjx5s2dyjlo",
+     "name": "Trash Bags, Can Liners 4 Gal",
+     "unit": "box",
+     "url": "https://www.amazon.com/dp/B09NQGR39K",
+     "qty": 1,
+     "received": false,
+     "receivedDate": null
+    },
+    {
+     "itemId": "trash",
+     "name": "Trash Bags, Tall Kitchen Drawstring",
+     "unit": "box",
+     "url": "https://www.amazon.com/Amazon-Basics-Kitchen-Drawstring-Gallon/dp/B093X8QQ12/ref=sr_1_6?crid=33QFT1RZ18N8J&dib=eyJ2IjoiMSJ9.gSyGq3iLrTvsT7ZWX-dJQwbHAnq0SY21MFQbH0q4U5hNDbUUElgRnsyiFIZudlaGXxVmdtEXZXiYZMy4lYqrVcZKxDoXVALzYveN-n41h8Nz5eAJYpos4t155f6uGjn39Z3b15mmXf3cWYmuut80lYDCsH0V6parMcM6jxibROZTSK3bb861GBggEeSyYswgJAEspSWsRVhiTo0VXDL1RYikJ_Lk9o6UfjOzzAJeL3nrvagTDvTpvInJJM2rW6WqYUf9hrRyG0t027h1AYr47w6nS94qAcAnI0vRAPGKaEk.hrkT1EklvkfffErnJIgS7LR_KYsht8Ti-jMfmX0MfbU&dib_tag=se&keywords=trash+bag+tall+kitchen+drawstring&qid=1789148028&rdc=1&sprefix=trash+bag+tall+kitchen+drawstring%2Caps%2C153&sr=8-6",
+     "qty": 1,
+     "received": false,
+     "receivedDate": null
+    },
+    {
+     "itemId": "mvjwkpdhvtth",
+     "name": "Hand Sanitizer Refill 1 Gal",
+     "unit": "Bottle",
+     "url": "https://www.amazon.com/dp/B0BWZSW3VC",
+     "qty": 1,
+     "received": false,
+     "receivedDate": null
+    },
+    {
+     "itemId": "mwdzhczqk3b3",
+     "name": "Highlighter, Purple",
+     "unit": "box",
+     "url": "https://www.amazon.com/Hi-LITER-Style-Fluorescent-Purple-24060/dp/B001AFB6SY/ref=sr_1_1?crid=394D2JPYH7TTR&dib=eyJ2IjoiMSJ9.ytXfjbuuHSjjaWDkEfK2uRCqB96Ha99zG24ThLRObkRqcrXik7V9amIeeSOC4iyTmma6_TmY5RAl8a6fT9BI77yYaDBfzrQF5vR7nSPMnQsa4VP2iuQrewP71XxAC1Yzy6woV-dAth-3wxUICzywKKIueRjYUeB-EmuN5xsEMi5ZVWqWXnQSgb49s3XcrzW1ACpoo1NLCG1SbuuUgGyBAUWvFBMErRjYEBJajEjrwp76wXUp5GE8AmB64nxnchaDxUlYduMU6cjunRli4NDZJUTERhezURh0Lf-4f0ZwOx8.55mfgcbRX5oZYryGGPC1J5vtbHOvFnbDtFLb19ygl4I&dib_tag=se&keywords=sharpie%2Bhighlighters%2Bpurple&qid=1794512905&sprefix=sharpie%2Bhighlighters%2Bpurpl%2Caps%2C184&sr=8-1&th=1",
+     "qty": 1,
+     "received": false,
+     "receivedDate": null
+    },
+    {
+     "itemId": "mxf87q7r1yct",
+     "name": "Plastic Water Cups",
+     "unit": "each",
+     "url": "https://www.amazon.com/Lamosi-Plastic-Disposable-Drinking-Wedding/dp/B0G1M2KHSC/ref=sr_1_16?crid=3LDHFDWR64N7L&dib=eyJ2IjoiMSJ9.CddlGqQ-t0Yu5EDCKLbSLRrkF4F9GPtZNn7qgfnEKJjzCDKCNOqYAGXOUmd98b4eI_C-6Vt0J4wij8_rJNU7KzqXoHPzvSDtFoBfCkcs1O5VVBKacWB2H0bN1asnBSSXjx4t-K7cP786NgBTtDVYl7UOkc4GrbRyhPaJKj7WbaK5F0Ayrkc-RgdJ9Fc-Ly3U6IwwzGnG0Fi9bgY50_MYsoeVXIzS-jjbPcj_tbRqzIUf_V1c3O0BCoq4brMMSuvh2-KHchSJTDXJ92_Sq2q3pQs_Q5unz6mqL-ArECKIWlk.Gb5aN0qVQ4gY0acZqwO3K1diXQCHkcjlN-j-QNRThBc&dib_tag=se&keywords=small%2Bwater%2Bcups&qid=1796766152&refinements=p_76%3A1249155011&rnid=1249153011&rps=1&sprefix=small%2Bwater%2Bcups%2Caps%2C136&sr=8-16&th=1",
+     "qty": 1,
+     "received": false,
+     "receivedDate": null
+    }
+   ],
+   "orderNo": "Emailed Amanda",
+   "u": 1796766441903
   }
  ],
- "cart": {
-  "mwdzhczqk3b3": 1,
-  "mvjwkpdhvtth": 1,
-  "tissue": 2,
-  "mxdhcgbogmja": 1,
-  "multifold": 2,
-  "rolltowels": 1,
-  "mvjx5s2dyjlo": 1,
-  "trash": 1,
-  "toilet": 1,
-  "mxf87q7r1yct": 1
- },
+ "cart": {},
  "cartT": {
-  "multifold": 1796765884213,
-  "rolltowels": 1796765955550,
-  "tissue": 1796765881718,
+  "multifold": 1796766441903,
+  "rolltowels": 1796766441903,
+  "tissue": 1796766441903,
   "paper": 1793028721485,
   "mvjvdtxl3dsj": 1793028721485,
   "mvjvhzw0jzd8": 1793028721485,
@@ -872,14 +959,14 @@
   "mw5j5v26khaq": 1794404473059,
   "mwc5qhpqeno1": 1794404473059,
   "mwc5yjdmwx17": 1794404486395,
-  "mwdzhczqk3b3": 1794514306211,
-  "mvjwkpdhvtth": 1794514336574,
+  "mwdzhczqk3b3": 1796766441903,
+  "mvjwkpdhvtth": 1796766441903,
   "mwm8i48a2n88": 1796660647369,
-  "mxdhcgbogmja": 1796660626928,
-  "mvjx5s2dyjlo": 1796765965198,
-  "trash": 1796765970717,
-  "toilet": 1796766018373,
-  "mxf87q7r1yct": 1796766218910
+  "mxdhcgbogmja": 1796766441903,
+  "mvjx5s2dyjlo": 1796766441903,
+  "trash": 1796766441903,
+  "toilet": 1796766441903,
+  "mxf87q7r1yct": 1796766441903
  },
  "deleted": {
   "mvjxfud6qng4": 1793216396793

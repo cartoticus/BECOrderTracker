@@ -450,9 +450,9 @@
    "deviceIds": [
     "dev-mw5j2007ug86"
    ],
-   "onHand": 0,
+   "onHand": 1,
    "minOnHand": null,
-   "u": 1794404248474
+   "u": 1796765862070
   },
   {
    "id": "mwdzhczqk3b3",
@@ -825,12 +825,12 @@
      "unit": "cartridge",
      "url": "",
      "qty": 1,
-     "received": false,
-     "receivedDate": null
+     "received": true,
+     "receivedDate": "2026-12-08"
     }
    ],
    "orderNo": "SO1530937",
-   "u": 1794404486395
+   "u": 1796765862070
   }
  ],
  "cart": {

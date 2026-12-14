@@ -922,8 +922,8 @@
      "unit": "Bottle",
      "url": "https://www.amazon.com/dp/B0BWZSW3VC",
      "qty": 1,
-     "received": false,
-     "receivedDate": null
+     "received": true,
+     "receivedDate": "2026-12-14"
     },
     {
      "itemId": "mwdzhczqk3b3",
@@ -945,7 +945,7 @@
     }
    ],
    "orderNo": "Emailed Amanda",
-   "u": 1797274565628
+   "u": 1797275817549
   }
  ],
  "cart": {},

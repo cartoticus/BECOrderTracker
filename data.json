@@ -207,9 +207,10 @@
    "notes": "",
    "interval": null,
    "changes": [],
-   "u": 1797274356171,
+   "u": 1798726997159,
    "deviceIds": [],
-   "minOnHand": null
+   "minOnHand": null,
+   "onHand": 0
   },
   {
    "id": "tonerset",

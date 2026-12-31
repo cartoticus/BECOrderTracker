@@ -949,13 +949,14 @@
   }
  ],
  "cart": {
-  "feeslip": 10
+  "feeslip": 10,
+  "paper": 1
  },
  "cartT": {
   "multifold": 1796766441903,
   "rolltowels": 1796766441903,
   "tissue": 1796766441903,
-  "paper": 1793028721485,
+  "paper": 1798726897076,
   "mvjvdtxl3dsj": 1793028721485,
   "mvjvhzw0jzd8": 1793028721485,
   "windex": 1793028721485,
